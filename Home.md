@@ -64,6 +64,16 @@ To export as web:
 
     ![](http://puu.sh/jSWOW.png)
 
-2. Gaea will generate web html, css, and js files in /publish/Level/Web/
+2. Gaea will generate web html, css, and js files in `/publish/Level/Web/`
 
-3. To preview these locally, start a local server (e.g. in Python 3 with `python -m simple.http 8001`, then going to `localhost:8001` in your browser.)
+3. To preview these locally, start a local server. This can be done in Python 3 with
+
+    `python -m http.server 8001`
+
+    and navigating to the below address in your browser:
+
+    `localhost:8001`
+
+    and finally selecting the .html file:
+
+    ![](http://puu.sh/jSXfG.png)
