@@ -53,3 +53,17 @@
 3. If the model looks incorrect, under Transform adjust its position, rotation, and size.
 
     ![](http://puu.sh/cjB7M.png)
+
+## Exporting the model
+
+From the Gaea program, the model can be exported into different forms such as standalone Windows .exe and Web. 
+
+To export as web:
+
+1. In the "Export" tab, select the "Web" checkbox, then click the "Export" button.
+
+    ![](http://puu.sh/jSWOW.png)
+
+2. Gaea will generate web html, css, and js files in /publish/Level/Web/
+
+3. To preview these locally, start a local server (e.g. in Python 3 with `python -m simple.http 8001`, then going to `localhost:8001` in your browser.)
